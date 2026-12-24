@@ -36,7 +36,7 @@
 
 1. Download **Thor-TDW-Revived.apk** from the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest).
 2. Open the APK on your phone and follow Android’s installation prompts. The APK includes the OBB, so there’s no separate download or folder to manage.
-3. Launch **Thor Probe**. Choose **One-Finger** to tap and move or **Virtual Gamepad** for a joystick. You can switch later in **Options**.
+3. Open **Thor The Dark World**. Choose **One-Finger** to tap and move or **Virtual Gamepad** for a joystick. You can switch later in **Options**.
 
 **Updating?** Install the full APK over your existing copy to keep your saves. Uninstalling the app or clearing its data deletes your progress.
 
@@ -48,18 +48,11 @@
 
 You can play offline without a PC or a game account.
 
-## Tested on Samsung Galaxy S26
-
-Mission 5 ran in landscape on the Galaxy S26 with an Exynos 2600. The game remembered the One-Finger control setting after a cold restart.
-
-![Mission 5 running on the Galaxy S26](screenshots/mission-5.png)
-
-Other devices and later missions are unverified. If you [report an issue](https://github.com/mustaqeemtariq/thor-tdw-revived/issues), please include your phone model, Android version, game release, and what happened.
+Tested on Samsung Galaxy S26. If you run into a problem, please [open an issue](https://github.com/mustaqeemtariq/thor-tdw-revived/issues) and include your device model.
 
 ## Credits
 
-- [Mustaqeem Tariq](https://github.com/mustaqeemtariq) developed the Android compatibility wrapper and offline changes.
-- [RedMemories](https://github.com/RedMemories) inspired this project with [The Amazing Spider-Man 2 Revived](https://github.com/RedMemories/TheAmazingSpiderman2Revived).
+- Thanks to [RedMemories](https://github.com/RedMemories) for the inspiration.
 - [Dynarmic](https://github.com/azahar-emu/dynarmic) runs the original 32-bit ARM game code on ARM64 phones.
 - Gameloft developed the original game. Thor and related characters belong to Marvel.
 
