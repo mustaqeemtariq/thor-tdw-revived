@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest/download/Thor-TDW-Revived.apk">Download the APK (960 MiB)</a></strong>
-  · <a href="https://github.com/mustaqeemtariq/thor-tdw-revived/releases">Release notes</a>
+  <a href="https://github.com/mustaqeemtariq/thor-tdw-revived/releases">Release notes</a>
   · <a href="https://github.com/mustaqeemtariq/thor-tdw-revived/issues">Report a problem</a>
 </p>
 
