@@ -22,7 +22,7 @@
 
 ## What’s included
 
-- Play in landscape at up to 60 FPS. The game lowers its frame rate when the phone heats up.
+- Play in landscape at up to 60 FPS.
 - Unlock Arenas through the campaign, fight waves offline and track your best score in each world.
 - Keep your progress and preferred controls on your phone between sessions.
 - Claim free Uru packs in the original shop whenever you need them.
