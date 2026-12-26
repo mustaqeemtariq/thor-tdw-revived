@@ -22,7 +22,8 @@
 
 ## What’s included
 
-- Play in landscape at 16:9. Wider screens show black bars on the sides.
+- Play in landscape at up to 60 FPS. The game lowers its frame rate when the phone heats up.
+- Unlock Arenas through the campaign, fight waves offline and track your best score in each world.
 - Keep your progress and preferred controls on your phone between sessions.
 - Claim free Uru packs in the original shop whenever you need them.
 - Buy Arena armor and weapons at their original in-game prices without waiting for a season.
@@ -33,11 +34,11 @@
 
 ## Install
 
-1. Download **Thor-TDW-Revived.apk** from the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest).
+1. Download **Thor-TDW-Revived.apk** from the [beta release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases).
 2. Open the APK on your phone and follow Android’s installation prompts. The APK includes the OBB, so there’s no separate download or folder to manage.
 3. Open **Thor The Dark World**. Choose **One-Finger** to tap and move or **Virtual Gamepad** for a joystick. You can switch later in **Options**.
 
-**Updating?** Install the full APK over your existing copy to keep your saves. Uninstalling the app or clearing its data deletes your progress.
+**Updating?** If you’ve already launched the full game (v0.1.2 or newer) and still have its data, install **Thor-TDW-Revived-update.apk** over it. If you’re unsure, install the full APK over your existing copy. Uninstalling the app or clearing its data deletes your progress.
 
 ## Requirements
 
@@ -47,7 +48,13 @@
 
 You can play offline without a PC or a game account.
 
-Tested on Samsung Galaxy S26. If you run into a problem, please [open an issue](https://github.com/mustaqeemtariq/thor-tdw-revived/issues) and include your device model.
+Tested on Samsung Galaxy S26.
+
+## Reporting a problem
+
+If the game stops, choose **Export report** or **Copy report** in the error dialog. For issues like missing sound or a frozen screen, long-press the game icon and select **Bug report** on launchers that support shortcuts. Do this soon after the problem occurs.
+
+Reports stay on your phone until you share them. They can include device and graphics details, recent in-game touches, game events and error information. Review the report, then [open an issue](https://github.com/mustaqeemtariq/thor-tdw-revived/issues) with the report, your phone model, what you did and what happened. Include the mission or Arena world if relevant.
 
 ## Credits
 
