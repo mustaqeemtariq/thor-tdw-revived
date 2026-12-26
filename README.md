@@ -34,7 +34,7 @@
 
 ## Install
 
-1. Download **Thor-TDW-Revived.apk** from the [beta release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases).
+1. Download **Thor-TDW-Revived.apk** from the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest).
 2. Open the APK on your phone and follow Android’s installation prompts. The APK includes the OBB, so there’s no separate download or folder to manage.
 3. Open **Thor The Dark World**. Choose **One-Finger** to tap and move or **Virtual Gamepad** for a joystick. You can switch later in **Options**.
 
