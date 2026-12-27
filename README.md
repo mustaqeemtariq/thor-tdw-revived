@@ -40,6 +40,12 @@
 
 **Updating?** If you’ve already launched the full game (v0.1.2 or newer) and still have its data, install **Thor-TDW-Revived-update.apk** over it. If you’re unsure, install the full APK over your existing copy. Uninstalling the app or clearing its data deletes your progress.
 
+## Update notifications
+
+**Notifications are optional.** On Android 13 or later, you can tap **Don’t allow** and keep playing offline. Thor skips update checks while notifications are off and won’t ask again. To enable them later, long-press the game icon, open **App info → Notifications**, turn notifications on, then reopen the game.
+
+With notifications enabled, Thor checks GitHub on first launch and about once a day when you’re online. Android may delay background checks. You’ll get one notification per new stable version. Tap **Download** to open the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest) and choose an APK. Thor never downloads or installs updates automatically.
+
 ## Requirements
 
 - A 64-bit Android phone with ARM64 (`arm64-v8a`) support
