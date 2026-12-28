@@ -1,36 +1,36 @@
-<p align="center">
-  <img src="screenshots/mjolnir.png" width="128" alt="Mjölnir surrounded by lightning">
-</p>
+# Thor: The Dark World – Revived
 
-<h1 align="center">Thor: The Dark World – Revived</h1>
+[![Thor raising Mjölnir on the game’s loading screen](screenshots/loading-screen.jpg)](screenshots/loading-screen.jpg)
 
-<p align="center">
-  Play Gameloft’s original Android campaign offline on modern ARM64 phones.
-</p>
+[Download the latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest) · [Installation guide](#install) · [Report a problem](#reporting-a-problem)
 
-<p align="center">
-  <a href="https://github.com/mustaqeemtariq/thor-tdw-revived/releases">Release notes</a>
-  · <a href="https://github.com/mustaqeemtariq/thor-tdw-revived/issues">Report a problem</a>
-</p>
+> Gameloft developed the original game. Thor and related characters belong to Marvel. This unofficial fan project is independent of Gameloft and Marvel.
 
-<p align="center">
-  <img src="screenshots/lightning.png" width="49%" alt="Thor calls down lightning on the bridge">
-  <img src="screenshots/frost-giants.png" width="49%" alt="Thor and his allies face Frost Giants on the ice">
-  <img src="screenshots/nine-realms.png" width="49%" alt="Thor battles an armored giant in a golden hall">
-  <img src="screenshots/allies.png" width="49%" alt="Thor leads his allies through forest ruins">
-</p>
+## What I did
 
-## What’s included
+I brought Gameloft’s original Android game back to modern 64-bit phones. You can play the campaign offline, unlock Arenas as you go and fight waves of enemies for a high score in each world. Your progress, best scores and control settings stay on your phone.
 
-- Play in landscape at up to 60 FPS.
-- Unlock Arenas through the campaign, fight waves offline and track your best score in each world.
-- Keep your progress and preferred controls on your phone between sessions.
-- Claim free Uru packs in the original shop whenever you need them.
-- Buy Arena armor and weapons at their original in-game prices without waiting for a season.
+[![The world selection screen with Vanaheim, Asgard, Jotunheim, Svartalfheim and Nidavellir](screenshots/worlds.jpg)](screenshots/worlds.jpg)
 
-<p align="center">
-  <img src="screenshots/armor.png" width="461" alt="A selection of Thor’s armor sets">
-</p>
+### Combat and graphics
+
+I recompiled parts of the original 32-bit engine ahead of time for ARM64. Dynarmic translates the remaining code as you play. The game runs in landscape at up to 60 FPS, depending on your phone and the action on screen.
+
+| Swinging Mjölnir in Asgard | Calling down lightning |
+|:---:|:---:|
+| [![Thor swings his hammer into a group of enemies during a six-hit combo](screenshots/hammer-swing.jpg)](screenshots/hammer-swing.jpg) | [![Lightning strikes the bridge around Thor as he raises Mjölnir](screenshots/lightning-strike.jpg)](screenshots/lightning-strike.jpg) |
+
+Long-press the game icon and choose **High graphics** for smoother edges and sharper textures at an angle. This mode requests 4× anti-aliasing and up to 8× anisotropic filtering where supported. Anti-aliasing stays off on detected MediaTek Dimensity and Google Tensor phones for compatibility. Launch the game normally to use the default settings.
+
+I also fixed dark ground tiles in Vanaheim mission 45, adjusted the lighting in the first Nidavellir mission and restored the red brushstroke behind the hit counter on lower graphics settings.
+
+### Free Uru and Arena gear
+
+Tap the **+** next to your blue Uru balance and choose any **Free** bundle. You can also earn Uru by playing. Arena armor and weapons are available at their original in-game prices without waiting for a season.
+
+| Free Uru bundles | Arena armor for Uru |
+|:---:|:---:|
+| [![The Uru shop with every visible bundle marked Free](screenshots/uru-shop.jpg)](screenshots/uru-shop.jpg) | [![Beta Ray Bill, Dark World Casual and Old Thor armor priced at 2,200, 2,400 and 2,600 Uru](screenshots/arena-armor.jpg)](screenshots/arena-armor.jpg) |
 
 ## Install
 
@@ -39,20 +39,6 @@
 3. Open **Thor The Dark World**. Choose **One-Finger** to tap and move or **Virtual Gamepad** for a joystick. You can switch later in **Options**.
 
 **Updating?** If you’ve already launched the full game (v0.1.2 or newer) and still have its data, install **Thor-TDW-Revived-update.apk** over it. If you’re unsure, install the full APK over your existing copy. Uninstalling the app or clearing its data deletes your progress.
-
-## Graphics and performance
-
-For smoother edges and sharper textures at an angle, long-press the game icon and choose **High graphics**. This requests 4× anti-aliasing and up to 8× anisotropic filtering where supported. Anti-aliasing stays off on detected MediaTek Dimensity and Google Tensor phones for compatibility. Launch the game normally for the default settings.
-
-Version 0.1.23 fixes dark ground tiles in Vanaheim mission 45 and adjusts lighting in the opening Nidavellir mission. It also restores the red brushstroke behind the hit counter on phones that use the lowest graphics profile.
-
-The game targets up to 60 FPS. If combat stutters, try the default settings and [send a report](#reporting-a-problem) right after it happens. Include the graphics setting and whether the slowdown started when more enemies appeared.
-
-## Update notifications
-
-**Notifications are optional.** On Android 13 or later, you can tap **Don’t allow** and keep playing offline. Thor skips update checks while notifications are off and won’t ask again. To enable them later, long-press the game icon, open **App info → Notifications**, turn notifications on, then reopen the game.
-
-With notifications enabled, Thor checks GitHub on first launch and about once a day when you’re online. Android may delay background checks. You’ll get one notification per new stable version. Tap **Download** to open the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest) and choose an APK. Thor never downloads or installs updates automatically.
 
 ## Requirements
 
@@ -64,16 +50,22 @@ You can play offline without a PC or a game account.
 
 Tested on Samsung Galaxy S26.
 
+## Update notifications
+
+**Notifications are optional.** On Android 13 or later, you can tap **Don’t allow** and keep playing offline. Thor skips update checks while notifications are off and won’t ask again. To enable them later, long-press the game icon, open **App info → Notifications**, turn notifications on, then reopen the game.
+
+With notifications enabled, Thor checks GitHub on first launch and about once a day when you’re online. Android may delay background checks. You’ll get one notification per new stable version. Tap **Download** to open the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest) and choose an APK. Thor never downloads or installs updates automatically.
+
 ## Reporting a problem
 
 If the game stops, choose **Export report** or **Copy report** in the error dialog. For issues like missing sound or a frozen screen, long-press the game icon and select **Bug report** on launchers that support shortcuts. Do this soon after the problem occurs.
 
 Reports stay on your phone until you share them. They can include device and graphics details, recent in-game touches, game events and error information. Review the report, then [open an issue](https://github.com/mustaqeemtariq/thor-tdw-revived/issues) with the report, your phone model, what you did and what happened. Include the mission or Arena world if relevant.
 
+If combat stutters, mention whether you used **High graphics** and how many enemies were on screen.
+
 ## Credits
 
-- Thanks to [RedMemories](https://github.com/RedMemories) for the inspiration.
-- [Dynarmic](https://github.com/azahar-emu/dynarmic) runs the original 32-bit ARM game code on ARM64 phones.
-- Gameloft developed the original game. Thor and related characters belong to Marvel.
-
-This unofficial fan project is independent of Gameloft and Marvel.
+- [RedMemories](https://github.com/RedMemories/IronMan3Revived) inspired this revival.
+- [Dynarmic](https://github.com/azahar-emu/dynarmic) runs the parts of the original engine that haven’t been recompiled ahead of time.
+- Original game by Gameloft.
