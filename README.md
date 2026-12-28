@@ -20,9 +20,19 @@ I recompiled parts of the original 32-bit engine ahead of time for ARM64. Dynarm
 |:---:|:---:|
 | [![Thor swings his hammer into a group of enemies during a six-hit combo](screenshots/hammer-swing.jpg)](screenshots/hammer-swing.jpg) | [![Lightning strikes the bridge around Thor as he raises Mjölnir](screenshots/lightning-strike.jpg)](screenshots/lightning-strike.jpg) |
 
-Long-press the game icon and choose **High graphics** for smoother edges and sharper textures at an angle. This mode requests 4× anti-aliasing and up to 8× anisotropic filtering where supported. Anti-aliasing stays off on detected MediaTek Dimensity and Google Tensor phones for compatibility. Launch the game normally to use the default settings.
+On supported Adreno, Mali and PowerVR phones, the game automatically uses simpler models, fewer particles and lighter shadows to keep combat running smoothly.
+
+Long-press the game icon and choose **High graphics** to use the original detail settings with smoother edges and sharper textures at an angle. This mode requests 4× anti-aliasing and up to 8× anisotropic filtering where supported. Anti-aliasing stays off on detected MediaTek Dimensity and Google Tensor phones for compatibility. Launch the game normally to return to the automatic settings.
 
 I also fixed dark ground tiles in Vanaheim mission 45, adjusted the lighting in the first Nidavellir mission and restored the red brushstroke behind the hit counter on lower graphics settings.
+
+### Jotunheim Arena
+
+Once you’ve unlocked the Arena, tap the red Arena icon beside mission 32 on the Jotunheim map. Summon your Einherjar and try to survive at least five waves. You can play offline and beat your own best score.
+
+| Wave 1 | Wave 2 |
+|:---:|:---:|
+| [![Thor and a shield bearer surrounded by wolves beside a wall of ice](screenshots/jotunheim-wave-1.jpg)](screenshots/jotunheim-wave-1.jpg) | [![Thor and his allies regroup on the ice as the second wave begins](screenshots/jotunheim-wave-2.jpg)](screenshots/jotunheim-wave-2.jpg) |
 
 ### Free Uru and Arena gear
 
@@ -54,7 +64,9 @@ Tested on Samsung Galaxy S26.
 
 **Notifications are optional.** On Android 13 or later, you can tap **Don’t allow** and keep playing offline. Thor skips update checks while notifications are off and won’t ask again. To enable them later, long-press the game icon, open **App info → Notifications**, turn notifications on, then reopen the game.
 
-With notifications enabled, Thor checks GitHub on first launch and about once a day when you’re online. Android may delay background checks. You’ll get one notification per new stable version. Tap **Download** to open the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest) and choose an APK. Thor never downloads or installs updates automatically.
+With notifications enabled, Thor checks GitHub when you launch the game or reopen it from the background. It also checks about once a day when you’re online. Android may delay background checks.
+
+Look in your notification shade for **Game updates**. Alerts are silent by default and appear once per new stable version. Tap **Download** to open the [latest release](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/latest) and choose an APK. Thor never downloads or installs updates automatically.
 
 ## Reporting a problem
 
