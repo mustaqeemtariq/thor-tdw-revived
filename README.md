@@ -40,6 +40,14 @@
 
 **Updating?** If you’ve already launched the full game (v0.1.2 or newer) and still have its data, install **Thor-TDW-Revived-update.apk** over it. If you’re unsure, install the full APK over your existing copy. Uninstalling the app or clearing its data deletes your progress.
 
+## Graphics and performance
+
+For smoother edges and sharper textures at an angle, long-press the game icon and choose **High graphics**. This requests 4× anti-aliasing and up to 8× anisotropic filtering where supported. Anti-aliasing stays off on detected MediaTek Dimensity and Google Tensor phones for compatibility. Launch the game normally for the default settings.
+
+Version 0.1.23 fixes dark ground tiles in Vanaheim mission 45 and adjusts lighting in the opening Nidavellir mission. It also restores the red brushstroke behind the hit counter on phones that use the lowest graphics profile.
+
+The game targets up to 60 FPS. If combat stutters, try the default settings and [send a report](#reporting-a-problem) right after it happens. Include the graphics setting and whether the slowdown started when more enemies appeared.
+
 ## Update notifications
 
 **Notifications are optional.** On Android 13 or later, you can tap **Don’t allow** and keep playing offline. Thor skips update checks while notifications are off and won’t ask again. To enable them later, long-press the game icon, open **App info → Notifications**, turn notifications on, then reopen the game.
