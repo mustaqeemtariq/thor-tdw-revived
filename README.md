@@ -28,7 +28,7 @@ I also fixed dark ground tiles in Vanaheim mission 45, adjusted the lighting in 
 
 ### Jotunheim Arena
 
-Once you’ve unlocked the Arena, tap the red Arena icon beside mission 32 on the Jotunheim map. Summon your Einherjar and try to survive at least five waves. You can play offline and beat your own best score.
+Once you’ve unlocked the Arena, tap the red Arena icon on the map. Summon your Einherjar and try to survive at least five waves. You can play offline and beat your own best score.
 
 | Wave 1 | Wave 2 |
 |:---:|:---:|
