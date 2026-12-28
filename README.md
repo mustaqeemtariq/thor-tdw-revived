@@ -20,11 +20,11 @@ I recompiled parts of the original 32-bit engine ahead of time for ARM64. Dynarm
 |:---:|:---:|
 | [![Thor swings his hammer into a group of enemies during a six-hit combo](screenshots/hammer-swing.jpg)](screenshots/hammer-swing.jpg) | [![Lightning strikes the bridge around Thor as he raises Mjölnir](screenshots/lightning-strike.jpg)](screenshots/lightning-strike.jpg) |
 
-On supported Adreno, Mali and PowerVR phones, the game automatically uses simpler models, fewer particles and lighter shadows to keep combat running smoothly.
+Combat and cutscenes use the original map lighting. Full scenery, models and particle effects are enabled by default, including the gate and mist in Vanaheim mission 47. On selected Adreno, Mali and PowerVR phones, the game reduces enemy shadows and the resolution of some effects to help performance.
 
-Long-press the game icon and choose **High graphics** to use the original detail settings with smoother edges and sharper textures at an angle. This mode requests 4× anti-aliasing and up to 8× anisotropic filtering where supported. Anti-aliasing stays off on detected MediaTek Dimensity and Google Tensor phones for compatibility. Launch the game normally to return to the automatic settings.
+Long-press the game icon and choose **High graphics** for smoother edges and sharper textures at an angle. This mode requests 4× anti-aliasing and up to 8× anisotropic filtering where supported. Anti-aliasing stays off on detected MediaTek Dimensity and Google Tensor phones for compatibility. Launch the game normally to return to the automatic settings.
 
-I also fixed dark ground tiles in Vanaheim mission 45, adjusted the lighting in the first Nidavellir mission and restored the red brushstroke behind the hit counter on lower graphics settings.
+I also restored the red brushstroke behind the hit counter on lower graphics settings.
 
 ### Arena
 
