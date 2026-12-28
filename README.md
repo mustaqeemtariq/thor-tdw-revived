@@ -26,7 +26,7 @@ Long-press the game icon and choose **High graphics** to use the original detail
 
 I also fixed dark ground tiles in Vanaheim mission 45, adjusted the lighting in the first Nidavellir mission and restored the red brushstroke behind the hit counter on lower graphics settings.
 
-### Jotunheim Arena
+### Arena
 
 Once you’ve unlocked the Arena, tap the red Arena icon on the map. Summon your Einherjar and try to survive at least five waves. You can play offline and beat your own best score.
 
