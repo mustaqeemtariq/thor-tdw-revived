@@ -16,7 +16,7 @@ I brought Gameloft’s original Android game back to modern 64-bit phones. You c
 
 I recompiled parts of the original 32-bit engine ahead of time for ARM64. Dynarmic translates the remaining code as you play. The game runs in landscape at up to 60 FPS, depending on your phone and the action on screen.
 
-| Swinging Mjölnir in Asgard | Calling down lightning |
+|  |  |
 |:---:|:---:|
 | [![Thor swings his hammer into a group of enemies during a six-hit combo](screenshots/hammer-swing.jpg)](screenshots/hammer-swing.jpg) | [![Lightning strikes the bridge around Thor as he raises Mjölnir](screenshots/lightning-strike.jpg)](screenshots/lightning-strike.jpg) |
 
