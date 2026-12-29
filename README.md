@@ -16,6 +16,8 @@ I brought Gameloft’s original Android game back to modern 64-bit phones. You c
 
 I recompiled parts of the original 32-bit engine ahead of time for ARM64. Dynarmic translates the remaining code as you play. The game runs in landscape at up to 60 FPS, depending on your phone and the action on screen.
 
+For [v0.1.27](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/tag/v0.1.27), I replayed the enemy waves in Vanaheim mission 48 to find out why combat slowed down. I used ARM NEON to speed up character animation, reduced how often Dynarmic stops to handle thread and graphics calls, and compiled a frequently used loop that prepares vertex data. Graphics settings are unchanged. Crowded fights can still drop frames.
+
 |  |  |
 |:---:|:---:|
 | [![Thor swings his hammer into a group of enemies during a six-hit combo](screenshots/hammer-swing.jpg)](screenshots/hammer-swing.jpg) | [![Lightning strikes the bridge around Thor as he raises Mjölnir](screenshots/lightning-strike.jpg)](screenshots/lightning-strike.jpg) |
