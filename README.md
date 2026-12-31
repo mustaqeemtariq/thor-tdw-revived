@@ -14,6 +14,8 @@ I brought Gameloft’s original Android game back to modern 64-bit phones. You c
 
 ### Combat and graphics
 
+In [v0.1.30](https://github.com/mustaqeemtariq/thor-tdw-revived/releases/tag/v0.1.30), the game releases a stuck touch when Android reports that a finger is gone or reuses its ID for a new press.
+
 I recompiled parts of the original 32-bit engine ahead of time for ARM64. Dynarmic translates the remaining code as you play. The game runs in landscape at up to 60 FPS, depending on your phone and the action on screen.
 
 I replayed the enemy waves in Vanaheim mission 48 to find out why combat slowed down. I used ARM NEON to speed up character animation, reduced how often Dynarmic stops to handle thread and graphics calls, and compiled a frequently used loop that prepares vertex data. Graphics settings are unchanged. Crowded fights can still drop frames.
