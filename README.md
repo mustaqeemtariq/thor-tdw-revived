@@ -30,7 +30,7 @@ I also restored the red brushstroke behind the hit counter on lower graphics set
 
 ### Frame rate
 
-Open **Settings** and choose **Auto**, **30**, **40** or **60** in the FPS row at the bottom. The change takes effect without a restart, and the game remembers your choice. **Auto** keeps the original behavior of up to 60 FPS.
+Open **Settings** and choose **Auto**, **30**, **40** or **60** in the FPS row at the bottom. **Auto** keeps the original behavior of up to 60 FPS. The other modes aim to show frames at evenly spaced intervals at the selected rate. The change takes effect without a restart, and the game remembers your choice.
 
 On a 60 Hz screen, try **30 FPS** if the game struggles to hold 60. On a 120 Hz screen, **40 FPS** also gives evenly spaced frames. Power saving can limit a 120 Hz screen to 60 Hz. Heat and crowded fights can lower the actual frame rate.
 
